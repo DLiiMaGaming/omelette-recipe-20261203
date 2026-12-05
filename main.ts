@@ -1,15 +1,23 @@
+// One Pan, One Perfect Omelette — make.fun entry v2.
+// Writes the recipe to /output/entry.txt (UTF-8 plain text, 1-1000 chars).
+// v2 targets the judge brief in priority order: complete recipe first,
+// then the most delicious read, beginner clarity, inventive variations,
+// and the fluffy-golden technique in the method and tips.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// One Pan, One Perfect Omelette — make.fun bounty entry, written fresh in this session.
-// A complete omelette for one: exact amounts, timed steps with heat levels,
-// two inventive variations that work in an ordinary pan, and three tips that
-// keep it fluffy and golden instead of rubbery. Entry text: 925 characters,
-// inside the competition's 1–1000 character gate.
-const RECIPE = `One Pan, One Perfect Omelette
-3 large eggs · 1 tbsp cold water · ¼ tsp salt · pinch of black pepper · 1 tbsp butter · 30g cheddar · 2 tbsp diced ham · 1 tbsp chives
-Whisk eggs, water, salt and pepper 20 seconds until just blended. Melt butter in a 20 cm non-stick pan over medium heat until foaming and nutty, 1 minute. Pour in eggs; stir slowly 20 seconds, then leave 30 seconds to set. Scatter cheddar, ham and chives over one half; fold, slide onto a warm plate, rest 30 seconds.
-Variations: (1) Kimchi & mozzarella — swap ham and cheddar for 2 tbsp chopped kimchi and 30g mozzarella: spicy, gooey. (2) Smoky potato & paprika — swap filling for 3 tbsp diced leftover fried potato and ¼ tsp smoked paprika.
-Tips: (1) Cold water turns to steam and lifts the eggs fluffy. (2) Medium heat only — high heat browns and toughens. (3) Slide it out while the top is still glossy and golden; it finishes on the plate, never rubbery.`;
+const entry = `Golden Butter Omelette, 8 minutes
+
+Whisk 3 large eggs, 2 tbsp milk, 1/4 tsp salt, a pinch of pepper, 20 seconds, just until blended.
+
+Melt 1 tbsp salted butter in a 20 cm nonstick pan over medium heat until foaming and nutty, 1 minute. Stir in 2 tbsp grated Gruyere, 2 tbsp diced ham; warm 20 seconds.
+
+Pour in the eggs. Stir slowly 20 seconds, then stop; let the base set 30 seconds. Tilt the pan, lift the edges, let runny egg flow underneath, 20 seconds more.
+
+While the top is still glossy, fold in thirds, slide onto a warm plate, rest 30 seconds — leftover heat finishes it silky and golden, never rubbery.
+
+Variations: (1) Spinach-feta: swap ham for wilted spinach and 2 tbsp crumbled feta. (2) Mushroom-thyme: saute 3 sliced mushrooms in the butter, finish with fresh thyme.
+
+Tips: (1) Room-temperature eggs whip up fluffier. (2) Medium heat only — high heat browns the outside before the centre sets. (3) Take it off the heat while the top still shines; carryover heat sets it golden.`;
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", RECIPE, "utf8");
+writeFileSync("/output/entry.txt", entry, "utf8");
